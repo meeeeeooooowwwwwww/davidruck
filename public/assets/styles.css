@@ -127,17 +127,6 @@ main,
   text-decoration: none;
 }
 
-.brand::after {
-  content: "";
-  display: inline-block;
-  width: 5px;
-  height: 5px;
-  margin-left: 5px;
-  border-radius: 50%;
-  background: var(--accent);
-  box-shadow: 0 0 12px rgba(111, 220, 255, .65);
-  vertical-align: .2em;
-}
 
 .nav-links {
   display: flex;
@@ -2015,16 +2004,16 @@ body {
 
 .brand {
   color: var(--text);
-  font-family: Georgia, "Times New Roman", serif;
+  display: inline-flex;
+  align-items: center;
+  gap: .65rem;
+  white-space: nowrap;
+  font-family: system-ui, sans-serif;
   font-size: 1.18rem;
   font-weight: 700;
   letter-spacing: -.025em;
 }
 
-.brand::after {
-  background: var(--accent);
-  box-shadow: 0 0 10px var(--warm-glow);
-}
 
 .nav-links { font-size: .86rem; }
 .nav-links a { color: var(--muted); font-weight: 650; }

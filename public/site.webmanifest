@@ -1,0 +1,11 @@
+{
+  "name": "David Ruck",
+  "short_name": "David Ruck",
+  "start_url": "/",
+  "display": "browser",
+  "icons": [
+    { "src": "/assets/icons/dr-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/assets/icons/dr-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/assets/icons/dr-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
