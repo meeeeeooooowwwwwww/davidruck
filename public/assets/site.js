@@ -30,7 +30,7 @@ function setTheme(theme, persist = false) {
     toggle.setAttribute('aria-label', resolved === 'dark' ? 'Switch to light theme' : 'Switch to dark theme');
   }
   const themeMeta = document.querySelector('meta[name="theme-color"]');
-  if (themeMeta) themeMeta.setAttribute('content', resolved === 'dark' ? '#0a201b' : '#f1f6f1');
+  if (themeMeta) themeMeta.setAttribute('content', resolved === 'dark' ? '#161719' : '#f8f8f6');
   if (persist) {
     try { localStorage.setItem(THEME_STORAGE_KEY, resolved); } catch {}
   }
