@@ -81,8 +81,8 @@ if (!videoScript.includes('function getYouTubeStart(') || !videoScript.includes(
 
 const homePath = path.join(PUBLIC.pathname, 'index.html');
 const home = await readFile(homePath, 'utf8');
-const heroEmbed = 'https://www.youtube-nocookie.com/embed/7OXCAh1Gg2A';
-const originalVideoUrl = 'https://www.youtube.com/watch?v=7OXCAh1Gg2A';
+const heroEmbed = 'https://www.youtube-nocookie.com/embed/lHnnwJ7NkRc';
+const originalVideoUrl = 'https://www.youtube.com/watch?v=lHnnwJ7NkRc';
 if ((home.match(/<iframe\b/g) || []).length !== 1) fail(homePath, 'homepage must have exactly one embedded player');
 if (!home.includes(`<iframe src="${heroEmbed}" title="Featured video on YouTube" loading="lazy"`)) fail(homePath, 'homepage must use the exact supplied YouTube embed and a descriptive accessible title');
 if (!home.includes('class="home-video-card" id="featured-video"')) fail(homePath, 'homepage featured-video container missing');
