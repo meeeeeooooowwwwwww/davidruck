@@ -27,7 +27,7 @@ class SharedStylesheetHandler {
   element(element) {
     const href = element.getAttribute('href') || '';
     if (href.startsWith('/assets/styles.css')) {
-      element.setAttribute('href', '/assets/styles.css?v=identity-20261201');
+      element.setAttribute('href', '/assets/styles.css?v=portfolio-20261207');
     }
   }
 }
